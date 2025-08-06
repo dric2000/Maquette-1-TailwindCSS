@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <title>Maquette 1</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-heebo">
+
+<!-- Menu de navigation -->
+<div class="flex justify-end items-center w-full px-50 py-10 font-[500] mb-30">
+    <ul class="flex gap-6">
+        <li><a class="text-[20px] text-[#000000]" href="#">Works</a></li>
+        <li><a class="text-[20px] text-[#000000]" href="#">Blog</a></li>
+        <li><a class="text-[20px] text-[#000000]" href="#">Contact</a></li>
+    </ul>
+</div>
+
+<!-- Section Héro -->
+<div class="flex flex-col lg:flex-row justify-center items-center gap-20 mx-10 mb-20">
+    <div>
+        <h1 class="text-4xl text-[#21243D] font-bold leading-tight">
+            Hi, I am John, <br /> Creative Technologist
+        </h1>
+        <p class="mt-5 text-[#21243D]">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.<br />
+            Velit officia consequat duis enim velit mollit. Exercitation veniam<br />
+            consequat sunt nostrud amet.
+        </p>
+        <button class="bg-[#FF6464] px-6 py-3 rounded mt-5 text-[20px] font-[500] text-white">
+            <a href="#">Download Resume</a>
+        </button>
+    </div>
+    <div>
+        <img src="photo.png" alt="Me" class="w-60 h-60 rounded-full object-cover" />
+    </div>
+</div>
+
+<!-- Blog -->
+<div class="bg-[#EDF7FA] py-10">
+    <div class="max-w-6xl mx-auto px-8 lg:px-16">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex justify-between items-center mb-5 max-w-5xl mx-auto">
+                <h2 class="text-[#21243D] font-[500] text-xl ">Recent posts</h2>
+                <a class="text-[#00ABCC] font-[400] text-sm " href="#">View all</a>
+            </div>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-5 justify-center max-w-4xl mx-auto">
+            <!-- Blog post 1 -->
+            <div class="bg-white justify-center flex-1 shadow-md rounded p-5">
+                <h2 class="text-[#21243D] font-bold text-[20px] leading-8">
+                    Making a design system from <br /> scratch
+                </h2>
+                <div class="flex items-center gap-x-10 text-sm text-[#21243D] mt-3 mb-2">
+                    <span>12 Feb 2020</span>
+                    <span class="text-[#D1D5DB]">|</span>
+                    <span>Figma, Icon Design</span>
+                </div>
+                <p class="text-sm text-[#21243D]">
+                    Amet minim mollit non deserunt ullamco est sit <br /> aliqua dolor do amet sint. Velit officia
+                    consequat <br /> duis enim velit mollit. Exercitation veniam <br /> consequat sunt nostrud amet.
+                </p>
+            </div>
+            <!-- Blog post 2 -->
+            <div class="bg-white justify-center flex-1 shadow-md rounded p-5">
+                <h2 class="text-[#21243D] font-bold text-[20px] leading-8">
+                    Creating pixel perfect icons in <br /> Figma
+                </h2>
+                <div class="flex items-center gap-x-10 text-sm text-[#21243D] mt-3 mb-2">
+                    <span>12 Feb 2020</span>
+                    <span class="text-[#D1D5DB]">|</span>
+                    <span>Figma, Icon Design</span>
+                </div>
+                <p class="text-sm text-[#21243D]">
+                    Amet minim mollit non deserunt ullamco est sit <br /> aliqua dolor do amet sint. Velit officia
+                    consequat <br /> duis enim velit mollit. Exercitation veniam <br /> consequat sunt nostrud amet.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Featured works -->
+<div class="py-10 max-w-4xl mx-auto">
+    <h2 class="text-[#21243D] font-[500] text-xl mb-5">Featured works</h2>
+    <div class="flex flex-col gap-10">
+
+        <!-- Work Card Template -->
+        <div class="flex flex-col lg:flex-row gap-5">
+            <img src="images/img2.png" alt="img1" class="w-60 h-40 rounded object-cover" />
+            <div>
+                <h3 class="text-[#21243D] font-bold text-[20px]">Designing Dashboards</h3>
+                <div class="flex items-center gap-5 mt-2">
+                    <span class="bg-[#142850] text-white rounded-full px-3 py-1 text-sm">2020</span>
+                    <span class="text-[#8695A4] text-sm">Dashboard</span>
+                </div>
+                <p class="text-sm text-[#21243D] mt-2">
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit<br />
+                    officia consequat duis enim velit mollit. Exercitation veniam consequat sunt <br> nostrud amet.
+                </p>
+            </div>
+        </div>
+
+        <hr class="border-[#E0E0E0]" />
+
+        <div class="flex flex-col lg:flex-row gap-5">
+            <img src="images/img1.png" alt="img2" class="w-60 h-40 rounded object-cover" />
+            <div>
+                <h3 class="text-[#21243D] font-bold text-[20px]">Vibrant Portraits of 2020</h3>
+                <div class="flex items-center gap-5 mt-2">
+                    <span class="bg-[#142850] text-white rounded-full px-3 py-1 text-sm">2018</span>
+                    <span class="text-[#8695A4] text-sm">Illustration</span>
+                </div>
+                <p class="text-sm text-[#21243D] mt-2">
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit<br />
+                    officia consequat duis enim velit mollit. Exercitation veniam consequat sunt <br> nostrud amet.
+                </p>
+            </div>
+        </div>
+
+        <hr class="border-[#E0E0E0]" />
+
+        <div class="flex flex-col lg:flex-row gap-5">
+            <img src="images/img3.png" alt="img3" class="w-60 h-40 rounded object-cover" />
+            <div>
+                <h3 class="text-[#21243D] font-bold text-[20px]">36 Days of Malayalam type</h3>
+                <div class="flex items-center gap-5 mt-2">
+                    <span class="bg-[#142850] text-white rounded-full px-3 py-1 text-sm">2018</span>
+                    <span class="text-[#8695A4] text-sm">Typography</span>
+                </div>
+                <p class="text-sm text-[#21243D] mt-2">
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit<br />
+                    officia consequat duis enim velit mollit. Exercitation veniam consequat sunt <br> nostrud amet.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="flex flex-col justify-center items-center mt-20 mb-10">
+    <div class="flex gap-5">
+        <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook-icon lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#">  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+        <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter-icon lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin-icon lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+    </div>
+    <p class="text-[#21243D] text-[12px] font-[400] mt-2">
+        Copyright ©2020 All rights reserved
+    </p>
+</footer>
+
+</body>
+</html>
